@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="UK-en">
+
+<head>
+    <title>Age Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+    <main>
+        <header>
+            <form action="#">
+                <div class="day">
+                    <div class="dayTitle">DAY</div>
+                    <input type="number" max="31" placeholder="DD" class="dayInput" required>
+                    <p class="day__error"></p>
+                </div>
+                <div class="month">
+                    <div class="monthTitle">MONTH</div>
+                    <input type="number" max="12" inputmode="numeric" placeholder="MM" class="monthInput" required>
+                    <p class="month__error"></p>
+                </div>
+                <div class="year">
+                    <div class="yearTitle">YEAR</div>
+                    <input type="text" inputmode="numeric" placeholder="YYYY" class="yearInput" required>
+                    <p class="year__error"></p>
+                </div>
+            </form>
+        </header>
+        <div class="iconWrapper">
+            <hr>
+            <div class="icon"><img src="icon-arrow.svg" alt="arrow-down icon"></div>
+        </div>
+
+        <div class="age">
+            <div class="outputWrapper">
+                <p class="yearOutput">--</p> years
+            </div>
+            <div class="outputWrapper">
+                <p class="monthOutput">--</p> months
+            </div>
+            <div class="outputWrapper">
+                <p class="dayOutput">--</p> days
+            </div>
+        </div>
+    </main>
+
+</body>
+<script src="app.js"></script>
+
+</html>
